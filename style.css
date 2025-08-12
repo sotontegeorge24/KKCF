@@ -1,0 +1,73 @@
+h1 {
+  height: auto;
+  width: auto;
+  font-family: montagu slab;
+  font-size: 25px;
+  color:#0433ff;
+  text-align: center;
+  
+}
+.mycontainer {
+  border: 2px lavender;
+  height: 50%;
+  width: 45%;
+  
+  }
+
+body {
+  background-color:lightgreen;
+  border-radius: 10px;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 45%;
+  border-radius: 10px;
+  padding: 10px;
+  border: 2px solid #0433ff;
+  height: 20%;
+}
+
+.navbar{
+  background-color: lightgreen;
+  border-radius: 10px;
+  padding: 10px;
+  justify-content: center;
+  border: 3px solid #0433ff;
+  height: 10%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.my-photo{
+  border-radius: 10px;
+  padding: 10px;
+  justify-content: center;
+  border: 2px solid #0433ff;
+  height: 10%;
+  width: 20%;
+}
+.main-title{
+  text-align: center;
+}
+
+.col-text-center{
+  border: 2px solid #0433ff;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+h2{
+  font-family: montagu slab;
+  font-size: 19px;
+  color:#ff40ff;
+  text-align: center
+}
